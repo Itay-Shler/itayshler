@@ -223,12 +223,13 @@
 
   footer { padding: 28px 0 10px; text-align: center; font-family: var(--mono); font-size: 11px; letter-spacing: .2em; color: var(--mute); }
   /* Accessibility statement: opens in place from the footer */
-  .a11y { margin-top: 14px; text-align: left; letter-spacing: normal; font-family: var(--sans); }
+  .privacy { margin: 10px auto 0; max-width: 46ch; font-family: var(--sans); font-size: 12px; letter-spacing: normal; line-height: 1.5; color: var(--mute); }
+  .a11y { margin-top: 14px; text-align: center; letter-spacing: normal; font-family: var(--sans); }
   .a11y summary { display: inline-block; cursor: pointer; font-family: var(--mono); font-size: 11px; letter-spacing: .16em; text-transform: uppercase; color: var(--mute); text-decoration: underline; text-underline-offset: 3px; list-style: none; }
   .a11y summary::-webkit-details-marker { display: none; }
   .a11y summary:hover { color: var(--fg); }
   .a11y[open] summary { color: var(--fg); }
-  .a11y .st { margin-top: 14px; padding: 16px 18px; border: 1px solid var(--line); border-radius: 14px; background: var(--panel); color: #d9d5cd; font-size: .92rem; line-height: 1.6; }
+  .a11y .st { text-align: left; margin-top: 14px; padding: 16px 18px; border: 1px solid var(--line); border-radius: 14px; background: var(--panel); color: #d9d5cd; font-size: .92rem; line-height: 1.6; }
   .a11y .st h2 { margin: 0 0 8px; font-size: 1.05rem; color: var(--fg); }
   .a11y .st p { margin: 0 0 10px; }
   .a11y .st ul { margin: 0 0 10px; padding-inline-start: 20px; }
@@ -398,6 +399,7 @@
 
   <footer>
     <div>&copy; SHLËR</div>
+    <p class="privacy">This site counts visits anonymously with Cloudflare Web Analytics. No cookies, no personal data.</p>
     <details class="a11y">
       <summary>Accessibility statement</summary>
       <div class="st">
@@ -527,5 +529,6 @@
   });
 })();
 </script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "08432e4a3336486ca646a3fdca383102"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
